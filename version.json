@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
-  "download_url": "https://zvid-watch.vercel.app/",
-  "notes": "Fix some errors"
+  "version": "2.5.0",
+  "download_url": "https://zvid-watch.vercel.app/api/download",
+  "notes": "• Smart Automation Player (auto stream detection + Manual switch)\n• Live Quality & File-Size Check (4K UHD to 480p SD)\n• Download multiple video qualities side-by-side\n• Export downloaded videos directly to phone storage\n• New dedicated Downloads tab & 215+ subtitles in 38 languages\n• Removed Companies tab & general bug fixes"
 }
