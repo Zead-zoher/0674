@@ -1,6 +1,6 @@
 [
   {
-    "name": "VidCore(1)",
+    "name": "Server(1)",
     "movies": "https://vidcore.io/movie/{tmdb_id}?autoPlay=false",
     "series": "https://vidcore.io/tv/{tmdb_id}/{season}/{episode}?autoPlay=false"
   }
