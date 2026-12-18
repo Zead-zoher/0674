@@ -1,11 +1,6 @@
 [
   {
-    "name": "vidsrc.sh(1)",
-    "movies": "https://vidsrc.sh/movie/{tmdb_id}",
-    "series": "https://vidsrc.sh/tv/{tmdb_id}/{season}/{episode}"
-  },
-  {
-    "name": "VidCore(2)",
+    "name": "VidCore(1)",
     "movies": "https://vidcore.io/movie/{tmdb_id}?autoPlay=false",
     "series": "https://vidcore.io/tv/{tmdb_id}/{season}/{episode}?autoPlay=false"
   }
